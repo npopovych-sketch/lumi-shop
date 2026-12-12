@@ -1,0 +1,32 @@
+{
+  "name": "lumi-candle-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lumi — інтернет-магазин авторських соєвих свічок (Символ 2027 року — Козлик)",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "vite",
+    "dev:server": "node --experimental-sqlite server/index.js",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node --experimental-sqlite server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.29.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
